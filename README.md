@@ -4,11 +4,12 @@ A smuggler's tank on a small, round Moon. Stay low, jump far, rob the forts, and
 
 ![The start menu, with a tank outside its hangar](start.png)
 
-| Your computer | Download |
+| Your computer or phone | Download |
 |---|---|
 | Windows 10 or 11 | **[Moon Tanks for Windows](../../releases/latest/download/Moon-Tanks-Windows.zip)** |
 | Mac with an M1 or newer | **[Moon Tanks for M-series Macs](../../releases/latest/download/Moon-Tanks-Mac-M-series.zip)** |
 | Older Mac with an Intel chip | **[Moon Tanks for Intel Macs](../../releases/latest/download/Moon-Tanks-Mac-Intel.zip)**, not yet tried on a real one |
+| Android phone from the last few years | **[Moon Tanks for Android](../../releases/download/v0.3.2-android/Moon-Tanks-Android.apk)**, first test, not yet tried on a real one |
 
 On a Mac, the Apple menu, About This Mac, tells you which chip you have.
 
@@ -22,8 +23,14 @@ On a Mac, the Apple menu, About This Mac, tells you which chip you have.
 2. Open it. macOS refuses the first time, because the game isn't signed with a paid Apple account yet. Click **Done**.
 3. In System Settings, Privacy & Security, scroll down and click **Open Anyway**. On macOS 14 or older, right-click the game and choose Open instead.
 
+**Android**
+1. Download the file on the phone and open it. Allow installs from your browser when Android asks.
+2. If a Samsung blocks it, turn off **Auto Blocker** in Settings, Security and privacy. Turn it back on afterwards.
+3. Play Protect may warn that it doesn't know the developer, because the game isn't from the Play Store. Choose to install anyway.
+4. Hold the phone sideways. Left thumb drives, right thumb looks, and tipping the phone leans the tank in the air.
+
 It sets its own graphics, so it should suit laptops without a graphics card too. Plug the charger in: it's faster. A mouse or an Xbox controller is best. The controls are in the menu and in `READ ME.txt`.
 
-**Testing it?** It helps to know what computer you have, whether it ran smoothly, and where you got stuck.
+**Testing it?** It helps to know what computer or phone you have, whether it ran smoothly, and where you got stuck.
 
 Made with [Godot Engine](https://godotengine.org/license).
