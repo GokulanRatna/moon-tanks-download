@@ -1,6 +1,6 @@
 # Moon Tanks
 
-A smuggler's tank on a small, round Moon. Stay low, jump far, rob the forts, and don't stand near the reactors. This is an early test build, 0.3.
+A smuggler's tank on a small, round Moon. Stay low, jump far, rob the forts, and don't stand near the reactors. This is an early test build, 0.4.
 
 ![The start menu, with a tank outside its hangar](start.png)
 
@@ -9,7 +9,7 @@ A smuggler's tank on a small, round Moon. Stay low, jump far, rob the forts, and
 | Windows 10 or 11 | **[Moon Tanks for Windows](../../releases/latest/download/Moon-Tanks-Windows.zip)** |
 | Mac with an M1 or newer | **[Moon Tanks for M-series Macs](../../releases/latest/download/Moon-Tanks-Mac-M-series.zip)** |
 | Older Mac with an Intel chip | **[Moon Tanks for Intel Macs](../../releases/latest/download/Moon-Tanks-Mac-Intel.zip)**, not yet tried on a real one |
-| Android phone from the last few years | **[Moon Tanks for Android](../../releases/download/v0.3.2-android/Moon-Tanks-Android.apk)**, first test, not yet tried on a real one |
+| Android phone from the last few years | **[Moon Tanks for Android](../../releases/latest/download/Moon-Tanks-Android.apk)**, first test, not yet tried on a real one |
 
 On a Mac, the Apple menu, About This Mac, tells you which chip you have.
 
@@ -30,6 +30,8 @@ On a Mac, the Apple menu, About This Mac, tells you which chip you have.
 4. Hold the phone sideways. Left thumb drives, right thumb looks, and tipping the phone leans the tank in the air.
 
 It sets its own graphics, so it should suit laptops without a graphics card too. Plug the charger in: it's faster. A mouse or an Xbox controller is best. The controls are in the menu and in `READ ME.txt`.
+
+**Playing with friends:** press Esc, then Friends. One of you starts a game and reads out the five-letter code. Everyone needs the same version, and phones and computers can play together.
 
 **Testing it?** It helps to know what computer or phone you have, whether it ran smoothly, and where you got stuck.
 
