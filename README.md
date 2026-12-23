@@ -1,6 +1,6 @@
 # Moon Tanks
 
-A smuggler's tank on a small, round Moon. Stay low, jump far, rob the forts, and don't stand near the reactors. This is an early test build, 0.7.0.
+A smuggler's tank on a small, round Moon. Stay low, jump far, rob the forts, and don't stand near the reactors. This is an early test build, 0.8.0.
 
 ![The start menu, with a tank outside its hangar](start.png)
 
